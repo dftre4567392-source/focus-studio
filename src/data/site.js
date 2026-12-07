@@ -1,0 +1,1 @@
+export const site={name:'FOCUS',nav:[['home','Главная'],['services','Услуги'],['portfolio','Работы'],['about','О студии'],['calculator','Калькулятор'],['contacts','Контакты']],email:'hello@focus.example'};
